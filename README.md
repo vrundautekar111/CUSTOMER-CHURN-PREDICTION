@@ -3,7 +3,7 @@ Goal: Predict whether a customer is likely to leave a company (Churn = Yes/No) b
 
   
 Technology stack
-Python 
+Python  
 Pandas / NumPy — data processing
 Scikit-learn — machine learning
 Matplotlib / Seaborn — analysis and graphs 
